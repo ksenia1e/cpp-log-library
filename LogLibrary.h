@@ -1,14 +1,14 @@
 #pragma once
 
-#ifdef _WIN32
-#ifdef LOGLIBRARY_EXPORTS
-#define LOGLIB_MODE __declspec(dllexport)
-#else
-#define LOGLIB_MODE __declspec(dllimport)
-#endif
-#else
+//#ifdef _WIN32
+//#ifdef LOGLIBRARY_EXPORTS
+//#define LOGLIB_MODE __declspec(dllexport)
+//#else
+//#define LOGLIB_MODE __declspec(dllimport)
+//#endif
+//#else
 #define LOGLIB_MODE
-#endif
+//#endif
 
 #include <string>
 
